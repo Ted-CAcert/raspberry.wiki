@@ -1,3 +1,4 @@
 = Notepad =
 
  * [[ATtiny with Arduino IDE|ATtiny-with-Arduino-IDE]]
+ * [[Einführung in die Hobby-Elektronik|Einführung-in-die-Hobby-Elektronik]]
