@@ -1,0 +1,25 @@
+= Einführung in die Hobby-Elektronik =
+
+== Bauteile ==
+
+=== Kondensator ===
+
+"Mini-Akku"
+
+{{https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Electrolytic_capacitors-P1090328.JPG/320px-Electrolytic_capacitors-P1090328.JPG|Verschiedene ElKo-Bauformen}}
+
+**Wichtig**: Markierter Anschluss an Minus-Pol!
+
+=== LED (Leuchtdiode) ===
+
+{{https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Verschiedene_LEDs.jpg/220px-Verschiedene_LEDs.jpg}}
+
+**Wichtig**: Kurzer Anschluss an Minus-Pol!
+
+=== Widerstand ===
+
+{{https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/3_Resistors.jpg/320px-3_Resistors.jpg}}
+
+* [[Artikel auf Wikipedia|https://de.wikipedia.org/wiki/Widerstand_(Bauelement)]]
+* [[Farbkodierung|https://de.wikipedia.org/wiki/Widerstand_%28Bauelement%29#Farbkodierung_auf_Widerst.C3.A4nden]]
+
