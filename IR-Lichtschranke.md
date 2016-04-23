@@ -8,4 +8,7 @@ Die 200:1-Taktung dient vor allem der reduzierung des Stromverbrauchs und dem Sc
 
 Die Sender-Diode LD 271 emmitiert IR-Licht mit einer Wellenlänge von 950 nm. 
 
-Das Gegenstück auf Empfängerseite bildet der Fototransistor BPW16N, dessen größte Empfindlichkeit bei einer Wellenlänge von 825 nm liegt. Obwohl bei 950 nm die Empfinglichkeit nur noch ca. 60% beträgt (im Vergleich: Fotodiode BPW43 hat dort noch über 90% ihrer Empfindlichkeit) wird durch die Transistor-Funktion ein etwa zehnmal höherer Lichtstrom erreicht als bei der BPW43. Die geringere Ansprechgeschwindigkeit (5 us gegenüber 4 ns der BPW43) spielt bei den hier verwendeten Frequenzen noch keine Rolle.
+Als Gegenstück auf Empfängerseite stand der Fototransistor BPW16N oder die Fotodiode BPW43 zur Auswahl.
+
+Obwohl der BPW16N laut Datenblatt eine höhere Empfindlichkeit und ausreichende Geschwindigkeit zu haben scheint, war bei Messungen das 50 kHz-Signal des Senders im Vergleich zur BPW43 deutlich schwächer zu erkennen. Anscheinend ist hier die Geschwindigkeit der Fotodiode relevanter als die Verstärkung des Fototransistors.
+
