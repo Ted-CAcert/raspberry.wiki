@@ -26,4 +26,6 @@ As an alternative a Sparkfun Feather 32u4 Bluefruit was evaluated, which should 
 
 To use this board with the Arduino IDE the URL `https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` has to be added in the preferences to the Board Manager URLs, the USB drivers for the Feather (as well as other Sparkfun boards) can be downloaded at [https://github.com/adafruit/Adafruit_Windows_Drivers/releases/download/2.0.0.0/adafruit_drivers_2.0.0.0.exe](https://github.com/adafruit/Adafruit_Windows_Drivers/releases/download/2.0.0.0/adafruit_drivers_2.0.0.0.exe)
 
-More details can be found at [https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide](https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide)
+The BLE library of Adafruit for the Arduino IDE can be downloaded at [https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/archive/master.zip](https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/archive/master.zip)
+
+More details can be found at [https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide](https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide) and [https://cdn-learn.adafruit.com/downloads/pdf/adafruit-feather-32u4-bluefruit-le.pdf](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-feather-32u4-bluefruit-le.pdf)
