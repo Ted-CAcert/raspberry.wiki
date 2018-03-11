@@ -20,6 +20,21 @@
 
 {{https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/3_Resistors.jpg/320px-3_Resistors.jpg}}
 
+"Stromreduzierer"
+
 * [[Artikel auf Wikipedia|https://de.wikipedia.org/wiki/Widerstand_(Bauelement)]]
 * [[Farbkodierung|https://de.wikipedia.org/wiki/Widerstand_%28Bauelement%29#Farbkodierung_auf_Widerst.C3.A4nden]]
 
+=== Transistoren ===
+
+{{https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Transistors-white.jpg/290px-Transistors-white.jpg}}
+
+Verstärker-Bauteil, "elektronischer Schalter"
+
+Hat 3 Anschlüsse, die "Basis" steuert den Strom der zwischen "Emitter" und "Kollektor" fließt.
+
+Heute werden statt den "normalen" oder "Bipolar"-Transistoren oft "Feldeffekt-Transistoren" (FET) verwendet, bei denen die Steuerung ohne Stromfluss durch die "Basis" (beim FET "Gate" genannt) funktioniert.
+
+Sowol Bipolar- als auch FET gibt es in zwei Varianten (NPN und PNP bie Bipolartransistoren, P-Kanal und N-Kanal bei FET), die sich in der Polarität der angelegten Spannungen und Ströme unterscheiden.
+
+* [[Artikel auf Wikipedia|https://de.wikipedia.org/wiki/Transistor]]
