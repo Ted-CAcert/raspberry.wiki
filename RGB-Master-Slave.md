@@ -14,7 +14,7 @@ Since I don't think that PWM makes sense without hardware support, I decided to 
 
 ## Master device
 
-The master device was given fewer thoughts, leavong details here as an exercise for the reader... :-)
+The master device was given fewer thoughts, leaving details here as an exercise for the reader... :-)
 
 ### Arduino Uno
 
@@ -24,6 +24,6 @@ The most simple solution is probably an Arduino Uno type board using the Wire li
 
 As an alternative a Sparkfun Feather 32u4 Bluefruit was evaluated, which should allow controlling the LED strips using the Bluetooth Low Energy (BLE) protocol supported by many smartphones.
 
-To use this board with the Arduino IDE the URL `https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` has to be added in the preferences to the Board Manager URLs.
+To use this board with the Arduino IDE the URL `https://adafruit.github.io/arduino-board-index/package_adafruit_index.json` has to be added in the preferences to the Board Manager URLs, the USB drivers for the Feather (as well as other Sparkfun boards) can be downloaded at [https://github.com/adafruit/Adafruit_Windows_Drivers/releases/download/2.0.0.0/adafruit_drivers_2.0.0.0.exe](https://github.com/adafruit/Adafruit_Windows_Drivers/releases/download/2.0.0.0/adafruit_drivers_2.0.0.0.exe)
 
 More details can be found at [https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide](https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide)
